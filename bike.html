@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUPER FOUR</title>
+
+  <style>
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      background-color: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+      line-height: 1.8;
+    }
+header{
+       height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.8),
+  rgba(0,0,0,0.7)),
+  url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1400&auto=format&fit=crop");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;      }
+    .hero h1{
+      font-size: 90px;
+      letter-spacing: 5px;
+      color: red;
+    }
+
+    .hero h2{
+      font-size: 20px;
+      margin-top: 10px;
+      letter-spacing: 3px;
+    }
+
+    .hero p{
+      font-size: 45px;
+      margin-top: 30px;
+      font-weight: bold;
+    }
+
+    section{
+      padding: 100px 10%;
+    }
+
+    .title{
+      font-size: 40px;
+      color: red;
+      margin-bottom: 40px;
+      border-left: 5px solid red;
+      padding-left: 15px;
+    }
+
+    .about-text{
+      font-size: 18px;
+      max-width: 900px;
+    }
+
+    .parts{
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card{
+      flex: 1;
+      min-width: 300px;
+      background-color: #1b1b1b;
+      border: 1px solid #333;
+      transition: 0.3s;
+    }
+
+    .card:hover{
+      transform: translateY(-10px);
+    }
+
+    .card img{
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .card-content{
+      padding: 20px;
+    }
+
+    .card-content h3{
+      color: red;
+      margin-bottom: 15px;
+      font-size: 25px;
+    }
+
+    .history{
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .bike{
+      background-color: #1a1a1a;
+      padding: 30px;
+      border-left: 4px solid red;
+    }
+
+    .bike h3{
+      color: red;
+      margin-bottom: 10px;
+      font-size: 28px;
+    }
+
+    footer{
+      text-align: center;
+      padding: 80px 20px;
+      background-color: black;
+    }
+
+    footer h2{
+      font-size: 40px;
+      margin-bottom: 20px;
+      color: red;
+    }
+
+    footer p{
+      font-size: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    @media(max-width: 768px){
+
+      .hero h1{
+        font-size: 50px;
+      }
+
+      .hero p{
+        font-size: 28px;
+      }
+
+      .title{
+        font-size: 30px;
+      }
+
+    }
+.hero{
+  animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+
+  from{
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="hero">
+
+      <h1>SUPER FOUR</h1>
+
+      <h2>PROJECT BIG-1</h2>
+
+ <p>
+      大きく<br>
+      美しく<br>
+      そして速く
+ </p>
+
+    </div>
+  </header>
+
+
+  <section>
+
+    <h2 class="title">ABOUT</h2>
+
+    <p class="about-text">
+      初代CB400 SUPER FOURは、1992年に誕生した伝説のネイキッドバイク。
+      直列4気筒エンジンによる滑らかな吹け上がりと、
+      重厚感あるスタイルで多くのライダーを魅了した。
+      PROJECT BIG-1という思想のもと、
+      「大きく、美しく、そして速く」を追求。
+      時代を超えて愛され続ける存在となった。
+    </p>
+
+  </section>
+
+
+  <section>
+
+    <h2 class="title">SPECIAL PARTS</h2>
+
+    <div class="parts">
+
+      <div class="card">
+
+        <img src="https://d1uzk9o9cg136f.cloudfront.net/f/16782548/rc/2022/08/26/23e0e8725ffbbbc2ae8df59c538cf7deaff6fb53.jpg">
+
+        <div class="card-content">
+
+          <h3>Round Headlight</h3>
+
+          <p>
+            初代らしさを象徴する丸目ヘッドライト。
+            シンプルながら圧倒的な存在感を放つ。
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class>
+
+        <img src="https://cdn-ak.f.st-hatena.com/images/fotolife/a/annex_n/20210316/20210316200520.jpg">
+
+        <div class="card-content">
+
+          <h3>Analog Meter</h3>
+
+          <p>
+            機械感あふれるアナログメーター。
+            当時の無骨な魅力を感じさせるデザイン。
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <section>
+
+    <h2 class="title">HISTORY</h2>
+
+    <div class="history">
+
+      <div class="bike">
+        <h3 style="font-size: 40px;">2nd Generation</h3>
+<img src="https://global.honda/content/site/global-jp/news-new/pc/1999/2990222/_jcr_content/par_news-body/newscolumn/par_news-col-1/newsimage.img.jpg/1715839868998.jpg" width="100">
+
+        <p style="font-size: 25px;">
+          より洗練されたデザインへ進化。
+          快適性とスポーツ性能を両立したモデル。
+        </p>
+      </div>
+
+
+      <div class="bike">
+        <h3 style="font-size: 40px;">3rd Generation</h3>
+<img src="https://motor-fan.jp/wp-content/uploads/2026/03/1715841747588.jpg" width="100">
+        <p style="font-size: 25px;">
+          VTECシステムを搭載し、
+          SUPER FOURらしい高回転サウンドをさらに強化。
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <footer>
+
+    <h2>SUPER FOUR FOREVER</h2>
+
+    <p>
+      時代が変わっても、
+      SUPER FOURの鼓動は色褪せない。
+    </p>
+
+  </footer>
+
+</body>
+</html>
